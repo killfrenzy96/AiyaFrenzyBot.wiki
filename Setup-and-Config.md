@@ -3,12 +3,12 @@
 - Set up [AUTOMATIC1111's Stable Diffusion AI Web UI](https://github.com/AUTOMATIC1111/stable-diffusion-webui).
 - Run the Web UI as local host with api (`COMMANDLINE_ARGS= --listen --api`).
 - Clone this repo.
+- See [Setting up a Discord Bot](https://github.com/killfrenzy96/AiyaFrenzyBot/wiki/Setting-up-a-Discord-Bot) to obtain your token.
 - Create a text file in your cloned repo called ".env", formatted like so:
 ```dotenv
 # .env
 TOKEN = put your bot token here
 ```
-  See [Setting up a Discord Bot](https://github.com/killfrenzy96/AiyaFrenzyBot/wiki/Setting-up-a-Discord-Bot) to obtain your token.
 - Run AIYA by running launch.bat (or launch.sh for Linux)
 
 # Config
