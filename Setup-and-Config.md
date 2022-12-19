@@ -3,7 +3,7 @@
 - Set up [AUTOMATIC1111's Stable Diffusion AI Web UI](https://github.com/AUTOMATIC1111/stable-diffusion-webui).
 - Run the Web UI as local host with api (`COMMANDLINE_ARGS= --listen --api`).
 - Clone this repo.
-- See [Setting up a Discord Bot](https://github.com/killfrenzy96/AiyaFrenzyBot/wiki/Setting-up-a-Discord-Bot) to obtain your token.
+- See [Setting up a Discord Bot](https://github.com/killfrenzy96/AiyaFrenzyBot/wiki/Setting-up-a-Discord-Bot) to a Discord bot token.
 - Create a text file in your cloned repo called ".env", formatted like so:
 ```dotenv
 # .env
