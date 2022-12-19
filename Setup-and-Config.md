@@ -8,7 +8,7 @@
 # .env
 TOKEN = put your bot token here
 ```
-See [Setting up a Discord Bot](https://github.com/killfrenzy96/AiyaFrenzyBot/wiki/Setting-up-a-Discord-Bot) to obtain your token.
+  See [Setting up a Discord Bot](https://github.com/killfrenzy96/AiyaFrenzyBot/wiki/Setting-up-a-Discord-Bot) to obtain your token.
 - Run AIYA by running launch.bat (or launch.sh for Linux)
 
 # Config
