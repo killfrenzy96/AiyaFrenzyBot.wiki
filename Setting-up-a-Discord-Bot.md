@@ -28,3 +28,5 @@ Under "Scope", you want to checkmark "bot" and "application.commands". Those sho
 ![image](https://user-images.githubusercontent.com/32452698/208443159-2b21e9f9-cc13-45c1-a149-1b06f7641f51.png)
 
 At the bottom, you'll get a generated URL that you can use to invite your bot to servers.
+
+![VG4BKcy](https://user-images.githubusercontent.com/32452698/208444248-a2c1239a-dc55-4cc3-a7da-f8a3c7b719d1.png)
