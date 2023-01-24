@@ -20,18 +20,18 @@ If you'd like to add more models/checkpoints, replace the default value and add 
 An example may look like:
 ```
 display_name|model_full_name|activator_token|native_resolution
-Default|v1-5-pruned-emaonly-float16.safetensors [7b68135d]||
-stable_diffusion_v1.5|v1-5-pruned-emaonly-float16.safetensors [7b68135d]||
-waifu_diffusion_v1.3|wd-v1-3-float16.safetensors [88058284]||
-openjourney_v4|mdjrny-v4.safetensors [038351b1]|mdjrny-v4 style|
-stable_diffusion_v2.1_768|v2-1_768-ema-pruned-float16.safetensors [0acd5bea]||768
-redshift_diffusion_v2_768|redshift-diffusion-768.safetensors [d841cc84]|redshift style|768
+Default|v1-5-pruned-emaonly-float16.safetensors||
+stable_diffusion_v1.5|v1-5-pruned-emaonly-float16.safetensors||
+waifu_diffusion_v1.3|wd-v1-3-float16.safetensors||
+openjourney_v4|mdjrny-v4.safetensors|mdjrny-v4 style|
+stable_diffusion_v2.1_768|v2-1_768-ema-pruned-float16.safetensors||768
+redshift_diffusion_v2_768|redshift-diffusion-768.safetensors|redshift style|768
 ```
 
 If a model has multiple activator tokens, you can duplicate the line with each. For example, I have two entries for the same model here:
 ```
-Pixel Sprites|publicPrompts-Pixel-Model.ckpt [916ea38c]|pixelsprite style|
-Pixel Scenes|publicPrompts-Pixel-Model.ckpt [916ea38c]|16bitscene style|
+Pixel Sprites|publicPrompts-Pixel-Model.ckpt|pixelsprite style|
+Pixel Scenes|publicPrompts-Pixel-Model.ckpt|16bitscene style|
 ```
 
 Notes
