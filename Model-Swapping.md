@@ -1,6 +1,5 @@
 AIYA supports swapping between any number of models/checkpoints you have loaded into your Web UI.
 
-
 On first launch, AIYA will generate a models.csv in its resources folder with a default dummy value, looking like this:
 ```
 display_name|model_full_name|activator_token|native_resolution
